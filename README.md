@@ -48,7 +48,7 @@ Abaixo estão as evidências do sistema executando o fluxo completo:
 **3. Persistência de Dados (MySQL):** Banco de dados confirmando que a IA extraiu corretamente o valor (8000 centavos = 80 reais), a categoria (PHARMA) e a descrição a partir de uma fala informal.
 ![Banco de Dados MySQL](bancoDeDados.png)
 
-## 🧠 O que você aprendeu durante o desafio
+##  O que você aprendeu durante o desafio
 * **Tool Calling (Function Calling) na Prática:** Entendi como transformar um LLM de um simples "gerador de texto" para um agente autônomo, capaz de tomar a decisão de acionar métodos Java e interagir com o banco de dados.
 * **Comportamento do Java com Tipos Primitivos:** Durante o desenvolvimento da validação de dados, consolidei o entendimento sobre a diferença entre classes Wrapper e tipos primitivos (como `long`), entendendo por que o compilador bloqueia checagens de `null` em primitivos, já que eles assumem um valor padrão (zero).
 * **Leitura de Logs e Rastreabilidade:** Aprendi a monitorar o fluxo interno do Spring AI ativando o nível de `DEBUG` e as queries do Hibernate (`show-sql`), o que foi fundamental para provar que a IA estava realmente chamando as funções locais de forma correta.
